@@ -1,0 +1,56 @@
+# Video to Post
+
+> Turn one recording into ready copies for short-video platforms, on your own computer.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![whisper.cpp](https://img.shields.io/badge/whisper.cpp-555555?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+## Overview
+
+Preparing a short video means cutting pauses, typing captions, picking a cover and writing the same text for several platforms. This local web app does the preparation and leaves every decision to you. The video stays on your computer and nothing is published.
+
+## Features
+
+- Silences are found and marked, and each cut can be heard, moved or undone
+- Arabic captions that you can correct, saved as SRT or burned into the video
+- Title, description, hashtags and cover, checked before approval
+- Copies for YouTube Shorts, TikTok, Instagram Reels and X
+- Arabic and English interface, and an optional n8n workflow that watches the folder
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Recording] --> B[Silence cuts and captions]
+    B --> C[Draft]
+    C --> D{You review}
+    D -- approve --> E[Copy per platform]
+    D -- change --> C
+```
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="images/video-to-post1.jpg" alt="Silences found and marked"><br><sub>Silences found and marked</sub></td>
+<td width="50%" align="center"><img src="images/video-to-post2.jpg" alt="Arabic captions"><br><sub>Arabic captions</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/video-to-post3.jpg" alt="Title, description and hashtags"><br><sub>Title, description and hashtags</sub></td>
+<td width="50%" align="center"><img src="images/video-to-post4.jpg" alt="Cover frame and text"><br><sub>Cover frame and text</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/video-to-post5.jpg" alt="Approved copies"><br><sub>Approved copies</sub></td>
+<td width="50%" align="center"><img src="images/video-to-post6.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
+</tr>
+</table>
+
+## Tech stack
+
+- Python (standard library server)
+- JavaScript, no framework
+- FFmpeg
+- whisper.cpp
+- n8n
+
+> [!NOTE]
+> The video and text shown are made up. The captions in these pictures come from a stand-in, not from real speech recognition.
