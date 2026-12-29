@@ -36,11 +36,15 @@ flowchart LR
 </tr>
 <tr>
 <td width="50%" align="center"><img src="images/video-to-post3.jpg" alt="Title, description and hashtags"><br><sub>Title, description and hashtags</sub></td>
-<td width="50%" align="center"><img src="images/video-to-post4.jpg" alt="Cover frame and text"><br><sub>Cover frame and text</sub></td>
+<td width="50%" align="center"><img src="images/video-to-post4.jpg" alt="Cover frame"><br><sub>Cover frame</sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="images/video-to-post5.jpg" alt="Approved copies"><br><sub>Approved copies</sub></td>
 <td width="50%" align="center"><img src="images/video-to-post6.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/video-to-post7.jpg" alt="n8n run: a new video starts processing"><br><sub>n8n run: a new video starts processing</sub></td>
+<td width="50%" align="center"><img src="images/video-to-post8.jpg" alt="n8n run: the ready notification"><br><sub>n8n run: the ready notification</sub></td>
 </tr>
 </table>
 
@@ -53,4 +57,4 @@ flowchart LR
 - n8n
 
 > [!NOTE]
-> The video and text shown are made up. The captions in these pictures come from a stand-in, not from real speech recognition.
+> The pictures were taken from the running app and a temporary local n8n, using a published short video. Speech recognition did not run while taking them: the caption text is from an earlier whisper.cpp run on the same narration. Title and hashtags were typed for the demo.
