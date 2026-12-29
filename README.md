@@ -57,4 +57,4 @@ flowchart LR
 - n8n
 
 > [!NOTE]
-> The pictures were taken from the running app and a temporary local n8n, using a published short video. Speech recognition did not run while taking them: the caption text is from an earlier whisper.cpp run on the same narration. Title and hashtags were typed for the demo.
+> The pictures were taken from the running app and a temporary local n8n, using an approved short video. Speech recognition did not run while taking them: the caption text is from an earlier whisper.cpp run on the same narration. Title and hashtags were typed for the demo.
