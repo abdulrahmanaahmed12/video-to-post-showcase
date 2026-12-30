@@ -1,0 +1,12 @@
+# Qassly · قصّلي
+
+| English interface | العربية | English | العربي |
+|---|---|---|---|
+| images/qassly-1-captions-en.jpg | images/qassly-1-captions-ar.jpg | Arabic captions on the video, editable line by line. | ترجمة عربية على الفيديو، وتعدّل كل سطر. |
+| images/qassly-2-text-en.jpg | images/qassly-2-text-ar.jpg | Title, description and hashtags for each platform. | عنوان ووصف وهاشتاقات لكل منصة. |
+| images/qassly-3-cover-en.jpg | images/qassly-3-cover-ar.jpg | Pick the cover frame from the video. | اختر صورة الغلاف من الفيديو. |
+| images/qassly-4-export-en.jpg | images/qassly-4-export-ar.jpg | Approve once and get a ready copy for every platform. | اعتمد مرة وخذ نسخة جاهزة لكل منصة. |
+| images/qassly-5-n8n-run-en.jpg | images/qassly-5-n8n-run-ar.jpg | n8n watches the folder and starts on every new video. | n8n يراقب المجلد ويبدأ مع كل فيديو جديد. |
+| images/qassly-6-cuts-en.jpg | images/qassly-6-cuts-ar.jpg | Silences are cut for you, and you can change any cut. | السكتات تنقص لحالها، وتقدر تغير أي قصة. |
+
+The n8n picture is the same in both languages: the n8n interface has no Arabic.
