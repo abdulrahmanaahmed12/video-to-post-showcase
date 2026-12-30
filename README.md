@@ -1,4 +1,9 @@
-# Video to Post
+# Qassly · قصّلي
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/logo-dark.svg">
+  <img src="brand/logo-light.svg" alt="Qassly" height="48">
+</picture>
 
 > Turn one recording into ready copies for short-video platforms, on your own computer.
 
