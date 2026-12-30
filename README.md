@@ -16,7 +16,12 @@ Preparing a short video means cutting pauses, typing captions, picking a cover a
 ## Features
 
 - Silences are found and marked, and each cut can be heard, moved or undone
-- Arabic captions that you can correct, saved as SRT or burned into the video
+- Arabic captions that you can edit, split, merge and retime, saved as SRT or burned into the video
+- Six caption fonts, any text and box colour, size and height, with the spoken word highlighted
+- Cut by word, with suggestions for hesitations and repeats
+- Opening title, your handle and logo, progress bar, gentle zoom and sound at cuts
+- Wide video turned vertical, short clips suggested from long ones, and optional English lines made on your computer
+- Cuts, captions and clips can be dragged on the timeline, with undo and redo
 - Title, description, hashtags and cover, checked before approval
 - Copies for YouTube Shorts, TikTok, Instagram Reels and X
 - Arabic and English interface, and an optional n8n workflow that watches the folder
@@ -50,6 +55,10 @@ flowchart LR
 <tr>
 <td width="50%" align="center"><img src="images/video-to-post7.jpg" alt="n8n run: a new video starts processing"><br><sub>n8n run: a new video starts processing</sub></td>
 <td width="50%" align="center"><img src="images/video-to-post8.jpg" alt="n8n run: the ready notification"><br><sub>n8n run: the ready notification</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/video-to-post9.jpg" alt="Caption fonts and colours"><br><sub>Caption fonts and colours</sub></td>
+<td width="50%" align="center"><img src="images/video-to-post10.jpg" alt="Title, handle, progress bar and zoom"><br><sub>Title, handle, progress bar and zoom</sub></td>
 </tr>
 </table>
 

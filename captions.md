@@ -8,5 +8,7 @@
 | images/qassly-4-export-en.jpg | images/qassly-4-export-ar.jpg | Approve once and get a ready copy for every platform. | اعتمد مرة وخذ نسخة جاهزة لكل منصة. |
 | images/qassly-5-n8n-run-en.jpg | images/qassly-5-n8n-run-ar.jpg | n8n watches the folder and starts on every new video. | n8n يراقب المجلد ويبدأ مع كل فيديو جديد. |
 | images/qassly-6-cuts-en.jpg | images/qassly-6-cuts-ar.jpg | Silences are cut for you, and you can change any cut. | السكتات تنقص لحالها، وتقدر تغير أي قصة. |
+| images/qassly-7-look-en.jpg | images/qassly-7-look-ar.jpg | Choose the caption font, colours, size and place, and light the spoken word. | اختر خط الترجمة ولونها وحجمها ومكانها، ولوّن الكلمة وقت ما تنقال. |
+| images/qassly-8-extras-en.jpg | images/qassly-8-extras-ar.jpg | Opening title, your handle and logo, progress bar, gentle zoom and sound at cuts. | عنوان أول الفيديو، حسابك وشعارك، شريط تقدم، وتقريب وصوت خفيف عند القص. |
 
 The n8n picture is the same in both languages: the n8n interface has no Arabic.
