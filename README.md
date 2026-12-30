@@ -13,6 +13,8 @@
 
 Preparing a short video means cutting pauses, typing captions, picking a cover and writing the same text for several platforms. This local web app does the preparation and leaves every decision to you. The video stays on your computer and nothing is published.
 
+It also runs in the browser at [qassly.abdulrahmanbh.com](https://qassly.abdulrahmanbh.com): free, with the video processed on the visitor's own device. The folder watching with n8n is only in the desktop version.
+
 ## Features
 
 - Silences are found and marked, and each cut can be heard, moved or undone
