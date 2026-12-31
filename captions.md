@@ -10,5 +10,7 @@
 | images/qassly-6-cuts-en.jpg | images/qassly-6-cuts-ar.jpg | Silences are cut for you, and you can change any cut. | السكتات تنقص لحالها، وتقدر تغير أي قصة. |
 | images/qassly-7-look-en.jpg | images/qassly-7-look-ar.jpg | Choose the caption font, colours, size and place, and light the spoken word. | اختر خط الترجمة ولونها وحجمها ومكانها، ولوّن الكلمة وقت ما تنقال. |
 | images/qassly-8-extras-en.jpg | images/qassly-8-extras-ar.jpg | Opening title, your handle and logo, progress bar, gentle zoom and sound at cuts. | عنوان أول الفيديو، حسابك وشعارك، شريط تقدم، وتقريب وصوت خفيف عند القص. |
+| images/qassly-9-hide-en.jpg | images/qassly-9-hide-ar.jpg | Blur a number or a name, and beep a word: it is hidden in the captions too. | غط رقم أو اسم، وحط تيييت على كلمة وتختفي من الترجمة بعد. |
+| images/qassly-10-size-en.jpg | images/qassly-10-size-ar.jpg | 4:5 and 1:1 sizes, and a picture that appears at the moment you choose. | مقاس 4:5 و1:1، وصورة تطلع بالوقت اللي تختاره. |
 
 The n8n picture is the same in both languages: the n8n interface has no Arabic.

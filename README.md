@@ -25,6 +25,9 @@ It also runs in the browser at [qassly.abdulrahmanbh.com](https://qassly.abdulra
 - Wide video turned vertical, short clips suggested from long ones, and optional English lines made on your computer
 - Cuts, captions and clips can be dragged on the timeline, with undo and redo
 - Title, description, hashtags and cover, checked before approval
+- A blurred box over a number or a name, and a beep that also hides the word in every text
+- 4:5 and 1:1 sizes, and a picture shown at a chosen moment
+- The browser version can be installed and keeps working without internet after the first video
 - Copies for YouTube Shorts, TikTok, Instagram Reels and X
 - Arabic and English interface, and an optional n8n workflow that watches the folder
 
@@ -61,6 +64,10 @@ flowchart LR
 <tr>
 <td width="50%" align="center"><img src="images/video-to-post9.jpg" alt="Caption fonts and colours"><br><sub>Caption fonts and colours</sub></td>
 <td width="50%" align="center"><img src="images/video-to-post10.jpg" alt="Title, handle, progress bar and zoom"><br><sub>Title, handle, progress bar and zoom</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/video-to-post11.jpg" alt="Hide a part and beep a word"><br><sub>Hide a part and beep a word</sub></td>
+<td width="50%" align="center"><img src="images/video-to-post12.jpg" alt="Square and 4:5 sizes, picture on the video"><br><sub>Square and 4:5 sizes, picture on the video</sub></td>
 </tr>
 </table>
 
