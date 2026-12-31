@@ -28,7 +28,8 @@ It also runs in the browser at [qassly.abdulrahmanbh.com](https://qassly.abdulra
 - A blurred box over a number or a name, and a beep that also hides the word in every text
 - 4:5 and 1:1 sizes, and a picture shown at a chosen moment
 - The browser version can be installed and keeps working without internet after the first video
-- Held hesitations are found from the sound and cut, and each can be restored
+- Hesitations are found from the sound by a small model trained on Gulf Arabic speech, and each cut can be restored
+- In the browser version captions are optional, and a short sample can be tried with nothing to download
 - The recording before and after, at the same moment
 - Copies for YouTube Shorts, TikTok, Instagram Reels and X
 - Arabic and English interface, and an optional n8n workflow that watches the folder
