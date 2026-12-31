@@ -13,5 +13,6 @@
 | images/qassly-9-hide-en.jpg | images/qassly-9-hide-ar.jpg | Blur a number or a name, and beep a word: it is hidden in the captions too. | غط رقم أو اسم، وحط تيييت على كلمة وتختفي من الترجمة بعد. |
 | images/qassly-10-size-en.jpg | images/qassly-10-size-ar.jpg | 4:5 and 1:1 sizes, and a picture that appears at the moment you choose. | مقاس 4:5 و1:1، وصورة تطلع بالوقت اللي تختاره. |
 | images/qassly-11-before-en.jpg | images/qassly-11-before-ar.jpg | See the recording before and after at the same moment; held hesitations are found and cut. | شوف التسجيل قبل وبعد بنفس اللحظة، والتردد يلقطه ويقصه. |
+| images/qassly-12-choose-en.jpg | images/qassly-12-choose-ar.jpg | After adding a video, choose what is done: cut, captions, sound, tall with the face followed, or everything. | بعد ما ترفع الفيديو تختار وش ينسوى: قص، ترجمة، صوت، طولي يلحق الوجه، أو كل شي. |
 
 The n8n picture is the same in both languages: the n8n interface has no Arabic.

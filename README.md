@@ -27,6 +27,9 @@ It also runs in the browser at [qassly.abdulrahmanbh.com](https://qassly.abdulra
 - Title, description, hashtags and cover, checked before approval
 - A blurred box over a number or a name, and a beep that also hides the word in every text
 - 4:5 and 1:1 sizes, and a picture shown at a chosen moment
+- Choose what is done with each video, or everything at once
+- A wide video turned tall can follow the face, on your own device
+- Several recordings can be joined into one video
 - The browser version can be installed and keeps working without internet after the first video
 - Hesitations are found from the sound by a small model trained on Gulf Arabic speech, and each cut can be restored
 - In the browser version captions are optional, and a short sample can be tried with nothing to download
@@ -75,6 +78,9 @@ flowchart LR
 <tr>
 <td width="50%" align="center"><img src="images/video-to-post13.jpg" alt="Before and after at the same moment"><br><sub>Before and after at the same moment</sub></td>
 <td width="50%"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/video-to-post14.jpg" alt="Choose what to do with a video"><br><sub>Choose what to do with a video</sub></td>
 </tr>
 </table>
 
